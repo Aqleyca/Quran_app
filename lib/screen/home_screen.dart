@@ -77,11 +77,11 @@ class _HomeScreenState extends State<HomeScreen> {
                   Row(
                     children: [
                       const CircleAvatar(
-                        backgroundColor: Color.fromARGB(255, 255, 187, 247),
+                        backgroundColor: Color.fromARGB(255, 111, 187, 206),
                         radius: 24,
                         child: Icon(
                           Icons.person,
-                          color: Color.fromARGB(255, 230, 100, 247),
+                          color: Color.fromARGB(255, 100, 247, 247),
                         ),
                       ),
                       const SizedBox(width: 12),
@@ -97,7 +97,7 @@ class _HomeScreenState extends State<HomeScreen> {
                             ),
                           ),
                           Text(
-                            'Ziad',
+                            'Azrililfadli SIUUUU!!!!',
                             style: TextStyle(
                               color: Colors.black,
                               fontSize: 15,
@@ -122,7 +122,7 @@ class _HomeScreenState extends State<HomeScreen> {
               Container(
                 padding: const EdgeInsets.all(20),
                 decoration: BoxDecoration(
-                  color: const Color.fromARGB(255, 244, 140, 245),
+                  color: const Color.fromARGB(255, 111, 187, 206),
                   borderRadius: BorderRadius.circular(16),
                   boxShadow: [
                     BoxShadow(
@@ -178,8 +178,8 @@ class _HomeScreenState extends State<HomeScreen> {
               DefaultTabController(
                 length: 3,
                 child: TabBar(
-                  indicatorColor: const Color.fromARGB(255, 226, 97, 255),
-                  labelColor: const Color.fromARGB(255, 226, 97, 255),
+                  indicatorColor: const Color.fromARGB(255, 100, 247, 247),
+                  labelColor: const Color.fromARGB(255, 100, 247, 247),
                   unselectedLabelColor: Colors.black54,
                   // labelStyle: GoogleFonts.poppins(fontWeight: FontWeight.bold),
                   tabs: const [

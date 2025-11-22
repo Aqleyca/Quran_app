@@ -175,14 +175,14 @@ class _SurahDetailsScreenState extends State<SurahDetailsScreen> {
                                     horizontal: 14,
                                   ),
                                   decoration: BoxDecoration(
-                                    color: Colors.pink.shade100,
+                                    color: const Color.fromARGB(255, 100, 247, 247),
                                     borderRadius: BorderRadius.circular(8),
                                   ),
                                   child: Text(
                                     '${index + 1}',
                                     style: TextStyle(
                                       fontWeight: FontWeight.bold,
-                                      color: Colors.purple.shade700,
+                                      color: const Color.fromARGB(255, 100, 247, 247),
                                     ),
                                   ),
                                 ),

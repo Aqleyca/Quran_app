@@ -21,7 +21,7 @@ Widget build(BuildContext context) {
       width: double.infinity,
       height: 240,
       decoration: BoxDecoration(
-        color: const Color.fromARGB(241, 255, 0, 212).withAlpha(50),
+        color: const Color.fromARGB(255, 100, 247, 247).withAlpha(50),
       ),
       child: Row(
         children: [
